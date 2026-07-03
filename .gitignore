@@ -30,6 +30,7 @@ frontend/.cache/
 .postgres/
 private/
 teste/
+whaticket-pro/
 backend/private/
 backend/logs/
 logs/
